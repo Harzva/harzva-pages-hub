@@ -10,7 +10,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-11-28T08:54:33Z",
+    "pushedAt": "2026-11-28T20:55:09Z",
     "updatedAt": "2026-11-12T09:19:57Z",
     "createdAt": "2026-05-12T09:49:47Z",
     "defaultBranchRef": {
@@ -257,7 +257,7 @@
           "name": "WeChat-Bot-3.2.0-macOS-arm64.zip",
           "url": "https://github.com/Harzva/app-use/releases/download/v3.2.0/WeChat-Bot-3.2.0-macOS-arm64.zip",
           "size": 10248118,
-          "downloadCount": 2,
+          "downloadCount": 3,
           "contentType": "application/zip"
         }
       ]
@@ -275,13 +275,13 @@
       "name": "JavaScript"
     },
     "pushedAt": "2026-10-26T07:46:14Z",
-    "updatedAt": "2026-10-26T07:46:19Z",
+    "updatedAt": "2026-11-28T18:16:55Z",
     "createdAt": "2026-10-19T19:07:05Z",
     "defaultBranchRef": {
       "name": "main"
     },
     "homepageUrl": "https://harzva.github.io/awesome-bot/",
-    "stargazerCount": 1,
+    "stargazerCount": 2,
     "forkCount": 0,
     "repositoryTopics": [
       "ai-agents",
@@ -958,7 +958,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-11-27T12:24:52Z",
+    "pushedAt": "2026-11-28T11:48:42Z",
     "updatedAt": "2026-11-12T12:15:33Z",
     "createdAt": "2026-05-14T09:29:39Z",
     "defaultBranchRef": {
@@ -992,7 +992,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-11-28T11:44:10Z",
+    "pushedAt": "2026-11-29T11:55:29Z",
     "updatedAt": "2026-11-12T12:07:09Z",
     "createdAt": "2026-05-14T09:27:13Z",
     "defaultBranchRef": {
@@ -1026,7 +1026,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-11-27T12:37:39Z",
+    "pushedAt": "2026-11-28T11:56:15Z",
     "updatedAt": "2026-11-12T12:26:19Z",
     "createdAt": "2026-05-14T09:29:34Z",
     "defaultBranchRef": {
@@ -1060,7 +1060,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-11-28T11:44:38Z",
+    "pushedAt": "2026-11-29T11:56:50Z",
     "updatedAt": "2026-11-12T12:09:21Z",
     "createdAt": "2026-05-14T09:29:45Z",
     "defaultBranchRef": {
@@ -1211,7 +1211,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-11-28T08:12:13Z",
+    "pushedAt": "2026-11-29T07:47:08Z",
     "updatedAt": "2026-11-15T16:07:43Z",
     "createdAt": "2026-04-01T03:55:26Z",
     "defaultBranchRef": {
@@ -1471,21 +1471,21 @@
           "name": "elsevier-skills-v2.7.0.zip",
           "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/elsevier-skills-v2.7.0.zip",
           "size": 53240882,
-          "downloadCount": 15,
+          "downloadCount": 16,
           "contentType": "application/zip"
         },
         {
           "name": "ieee-skills-v2.7.0.zip",
           "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip",
           "size": 92831483,
-          "downloadCount": 7,
+          "downloadCount": 8,
           "contentType": "application/zip"
         },
         {
           "name": "journal-skill-suites-v2.7.0.zip",
           "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/journal-skill-suites-v2.7.0.zip",
           "size": 148992508,
-          "downloadCount": 7,
+          "downloadCount": 8,
           "contentType": "application/zip"
         },
         {
@@ -1542,7 +1542,7 @@
           "name": "RepoAtlas-v0.6.6-macos-ARM64.tar.gz",
           "url": "https://github.com/Harzva/RepoAtlas/releases/download/v0.6.6/RepoAtlas-v0.6.6-macos-ARM64.tar.gz",
           "size": 775571,
-          "downloadCount": 7,
+          "downloadCount": 8,
           "contentType": "application/gzip"
         },
         {
