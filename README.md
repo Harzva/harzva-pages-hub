@@ -14,16 +14,16 @@ A visual wall for Harzva GitHub Pages sites, demos, docs, and live project surfa
 
 | Preview | Site | Project | Updated |
 |---|---|---|---:|
-| <img src="https://opengraph.githubassets.com/metarepo/Harzva/harzva-skills-hub" width="260" /> | [harzva-skills-hub](https://harzva.github.io/harzva-skills-hub/) | [Harzva/harzva-skills-hub](https://github.com/Harzva/harzva-skills-hub) | 2026-11-30 |
-| <img src="https://opengraph.githubassets.com/metarepo/Harzva/harzva-project-atlas" width="260" /> | [harzva-project-atlas](https://harzva.github.io/harzva-project-atlas/) | [Harzva/harzva-project-atlas](https://github.com/Harzva/harzva-project-atlas) | 2026-11-30 |
-| <img src="https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview" width="260" /> | [Agent-Job-Interview](https://harzva.github.io/Agent-Job-Interview/) | [Harzva/Agent-Job-Interview](https://github.com/Harzva/Agent-Job-Interview) | 2026-11-30 |
-| <img src="https://opengraph.githubassets.com/metarepo/Harzva/learn-likecc" width="260" /> | [learn-likecc](https://harzva.github.io/learn-likecc/) | [Harzva/learn-likecc](https://github.com/Harzva/learn-likecc) | 2026-11-30 |
-| <img src="https://opengraph.githubassets.com/metarepo/Harzva/harzva-release-hub" width="260" /> | [harzva-release-hub](https://harzva.github.io/harzva-release-hub/) | [Harzva/harzva-release-hub](https://github.com/Harzva/harzva-release-hub) | 2026-11-29 |
-| <img src="https://opengraph.githubassets.com/metarepo/Harzva/harzva-pages-hub" width="260" /> | [harzva-pages-hub](https://harzva.github.io/harzva-pages-hub/) | [Harzva/harzva-pages-hub](https://github.com/Harzva/harzva-pages-hub) | 2026-11-29 |
+| <img src="https://opengraph.githubassets.com/metarepo/Harzva/harzva-skills-hub" width="260" /> | [harzva-skills-hub](https://harzva.github.io/harzva-skills-hub/) | [Harzva/harzva-skills-hub](https://github.com/Harzva/harzva-skills-hub) | 2026-12-01 |
+| <img src="https://opengraph.githubassets.com/metarepo/Harzva/harzva-project-atlas" width="260" /> | [harzva-project-atlas](https://harzva.github.io/harzva-project-atlas/) | [Harzva/harzva-project-atlas](https://github.com/Harzva/harzva-project-atlas) | 2026-12-01 |
+| <img src="https://opengraph.githubassets.com/metarepo/Harzva/game-ddl" width="260" /> | [game-ddl](https://harzva.github.io/game-ddl/) | [Harzva/game-ddl](https://github.com/Harzva/game-ddl) | 2026-12-01 |
+| <img src="https://opengraph.githubassets.com/metarepo/Harzva/learn-likecc" width="260" /> | [learn-likecc](https://harzva.github.io/learn-likecc/) | [Harzva/learn-likecc](https://github.com/Harzva/learn-likecc) | 2026-12-01 |
+| <img src="https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview" width="260" /> | [Agent-Job-Interview](https://harzva.github.io/Agent-Job-Interview/) | [Harzva/Agent-Job-Interview](https://github.com/Harzva/Agent-Job-Interview) | 2026-12-01 |
+| <img src="https://opengraph.githubassets.com/metarepo/Harzva/harzva-release-hub" width="260" /> | [harzva-release-hub](https://harzva.github.io/harzva-release-hub/) | [Harzva/harzva-release-hub](https://github.com/Harzva/harzva-release-hub) | 2026-11-30 |
+| <img src="https://opengraph.githubassets.com/metarepo/Harzva/harzva-pages-hub" width="260" /> | [harzva-pages-hub](https://harzva.github.io/harzva-pages-hub/) | [Harzva/harzva-pages-hub](https://github.com/Harzva/harzva-pages-hub) | 2026-11-30 |
 | <img src="https://opengraph.githubassets.com/metarepo/Harzva/Harzva.github.io" width="260" /> | [Harzva.github.io](https://harzva.github.io/) | [Harzva/Harzva.github.io](https://github.com/Harzva/Harzva.github.io) | 2026-11-28 |
 | <img src="https://opengraph.githubassets.com/metarepo/Harzva/app-use" width="260" /> | [app-use](https://harzva.github.io/app-use/) | [Harzva/app-use](https://github.com/Harzva/app-use) | 2026-11-28 |
 | <img src="https://opengraph.githubassets.com/metarepo/Harzva/AgenticResearchLab" width="260" /> | [AgenticResearchLab](https://harzva.github.io/AgenticResearchLab/) | [Harzva/AgenticResearchLab](https://github.com/Harzva/AgenticResearchLab) | 2026-11-26 |
-| <img src="https://opengraph.githubassets.com/metarepo/Harzva/game-ddl" width="260" /> | [game-ddl](https://harzva.github.io/game-ddl/) | [Harzva/game-ddl](https://github.com/Harzva/game-ddl) | 2026-11-24 |
 | <img src="https://opengraph.githubassets.com/metarepo/Harzva/dsh-workbench-market" width="260" /> | [dsh-workbench-market](https://harzva.github.io/dsh-workbench-market/) | [Harzva/dsh-workbench-market](https://github.com/Harzva/dsh-workbench-market) | 2026-11-18 |
 | <img src="https://opengraph.githubassets.com/metarepo/Harzva/agentapp-connector" width="260" /> | [agentapp-connector](https://harzva.github.io/agentapp-connector/) | [Harzva/agentapp-connector](https://github.com/Harzva/agentapp-connector) | 2026-11-11 |
 
@@ -31,16 +31,16 @@ A visual wall for Harzva GitHub Pages sites, demos, docs, and live project surfa
 
 | Repository | Language | Stars | Forks | Updated | Description |
 |---|---:|---:|---:|---:|---|
-| [harzva-skills-hub](https://github.com/Harzva/harzva-skills-hub) | Python | 0 | 0 | 2026-11-30 | Auto-updating GitHub Pages registry of Harzva Codex skills, workflow skills, and agent recipes. |
-| [harzva-project-atlas](https://github.com/Harzva/harzva-project-atlas) | Python | 0 | 0 | 2026-11-30 | Download-first MetaRepo atlas for Harzva APK, EXE, package, archive, and release asset links. |
-| [Agent-Job-Interview](https://github.com/Harzva/Agent-Job-Interview) | TypeScript | 7 | 0 | 2026-11-30 | Agent job interview roadmap and practice training suite. |
-| [learn-likecc](https://github.com/Harzva/learn-likecc) | TypeScript | 57 | 8 | 2026-11-30 | Claude Code 源码逆向恢复项目 \| Source Map 逆向 · 架构分析 · 可运行版本 \| 1900+ 文件 · 51万行代码 · 12章节课程 |
-| [harzva-release-hub](https://github.com/Harzva/harzva-release-hub) | Python | 0 | 0 | 2026-11-29 | Auto-updating release hub for Harzva repositories with direct download assets and GitHub Pages. |
-| [harzva-pages-hub](https://github.com/Harzva/harzva-pages-hub) | Python | 0 | 0 | 2026-11-29 | Visual GitHub Pages hub for Harzva sites, demos, docs, and live project surfaces. |
+| [harzva-skills-hub](https://github.com/Harzva/harzva-skills-hub) | Python | 0 | 0 | 2026-12-01 | Auto-updating GitHub Pages registry of Harzva Codex skills, workflow skills, and agent recipes. |
+| [harzva-project-atlas](https://github.com/Harzva/harzva-project-atlas) | Python | 0 | 0 | 2026-12-01 | Download-first MetaRepo atlas for Harzva APK, EXE, package, archive, and release asset links. |
+| [game-ddl](https://github.com/Harzva/game-ddl) | JavaScript | 0 | 0 | 2026-12-01 | Game DDL topic family mirror with esports, game versions, and Steam upcoming releases |
+| [learn-likecc](https://github.com/Harzva/learn-likecc) | TypeScript | 57 | 8 | 2026-12-01 | Claude Code 源码逆向恢复项目 \| Source Map 逆向 · 架构分析 · 可运行版本 \| 1900+ 文件 · 51万行代码 · 12章节课程 |
+| [Agent-Job-Interview](https://github.com/Harzva/Agent-Job-Interview) | TypeScript | 7 | 0 | 2026-12-01 | Agent job interview roadmap and practice training suite. |
+| [harzva-release-hub](https://github.com/Harzva/harzva-release-hub) | Python | 0 | 0 | 2026-11-30 | Auto-updating release hub for Harzva repositories with direct download assets and GitHub Pages. |
+| [harzva-pages-hub](https://github.com/Harzva/harzva-pages-hub) | Python | 0 | 0 | 2026-11-30 | Visual GitHub Pages hub for Harzva sites, demos, docs, and live project surfaces. |
 | [Harzva.github.io](https://github.com/Harzva/Harzva.github.io) | JavaScript | 0 | 0 | 2026-11-28 | Personal portfolio, papers, Agent projects, and article collections. |
 | [app-use](https://github.com/Harzva/app-use) | Python | 1 | 0 | 2026-11-28 | App-Use Studio (macOS): Window-scoped desktop App-Use & Meta-RPA engine — headless AX concurrency, anti-ban guardrails, WeChat/WeCom/DingTalk/Feishu/XHS & any unseen app, stdio MCP + Bot Studio. |
 | [AgenticResearchLab](https://github.com/Harzva/AgenticResearchLab) | Python | 0 | 0 | 2026-11-26 | Evidence-grounded research intelligence for Agentic AI papers, code, retrieval, and project-to-paper proposals. |
-| [game-ddl](https://github.com/Harzva/game-ddl) | JavaScript | 0 | 0 | 2026-11-24 | Game DDL topic family mirror with esports, game versions, and Steam upcoming releases |
 | [dsh-workbench-market](https://github.com/Harzva/dsh-workbench-market) | Python | 0 | 0 | 2026-11-18 | Discover Dataelem DSH Desktop and DeepSeek Harness Web workbenches on GitHub |
 | [agentapp-connector](https://github.com/Harzva/agentapp-connector) | JavaScript | 0 | 0 | 2026-11-11 | Connect any app to agent platforms: native MCP configs, marketplace kits & preflight checks for 7 platforms (WorkBuddy, QwenWork, Doubao Work, ChatGPT/Codex, Cursor, Claude, ZCode) |
 | [mobilecode](https://github.com/Harzva/mobilecode) | Dart | 29 | 2 | 2026-11-07 | MobileCode - AI coding workspace for mobile devices |
@@ -60,7 +60,7 @@ A visual wall for Harzva GitHub Pages sites, demos, docs, and live project surfa
 | [GitReleaseMarket](https://github.com/Harzva/GitReleaseMarket) | Rust | 1 | 0 | 2026-06-21 | GitHub/Gitee APK discovery and release download tool |
 | [mcp-skills-hub](https://github.com/Harzva/mcp-skills-hub) | TypeScript | 0 | 0 | 2026-06-19 | MCP Skills Hub - 汇集50+ Model Context Protocol Skill与Server |
 | [ai-aggregator-hub](https://github.com/Harzva/ai-aggregator-hub) | TypeScript | 1 | 1 | 2026-06-19 | AI聚合平台导航站 - 汇集50+优质中转站、聚合平台、纯度检测工具 |
-| [pami-skill-suites](https://github.com/Harzva/pami-skill-suites) | Python | 4 | 0 | 2026-06-18 | Context-safe IEEE and Elsevier journal manuscript skill suites with metadata-only RAG trace assets |
+| [pami-skill-suites](https://github.com/Harzva/pami-skill-suites) | Python | 5 | 0 | 2026-06-18 | Context-safe IEEE and Elsevier journal manuscript skill suites with metadata-only RAG trace assets |
 | [RepoAtlas](https://github.com/Harzva/RepoAtlas) | Rust | 0 | 0 | 2026-05-28 | RepoAtlas maps multiple GitHub accounts to local Git checkouts, context categories, sync drift, and desktop folder actions. |
 | [everything-in-github](https://github.com/Harzva/everything-in-github) | TypeScript | 0 | 0 | 2026-05-16 | 综合 GitHub 资源收集仓库 - 成就徽章、个人资料工具、自动化工作流、社区活动、数据可视化 |
 | [design-md-flow](https://github.com/Harzva/design-md-flow) | Python | 1 | 0 | 2026-05-14 | Portable DESIGN.md workflow skill for agent-driven frontend design |
@@ -76,5 +76,5 @@ This MetaRepo refreshes itself with GitHub Actions.
 - Data source: GitHub REST API.
 - Privacy default: public repositories only.
 - Private mode: set `META_INCLUDE_PRIVATE=true` and provide `META_GITHUB_TOKEN` only when the meta repository is private.
-- Generated at: `2026-11-30T13:44:26.171304+00:00`.
+- Generated at: `2026-12-01T21:08:07.307629+00:00`.
 - Private repositories omitted from this public output: `13`.
