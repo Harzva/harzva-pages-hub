@@ -10,7 +10,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-13T05:13:11Z",
+    "pushedAt": "2026-12-14T04:23:50Z",
     "updatedAt": "2026-12-03T07:06:14Z",
     "createdAt": "2026-05-12T09:49:47Z",
     "defaultBranchRef": {
@@ -493,6 +493,40 @@
     }
   },
   {
+    "name": "botstudio-game-arena",
+    "nameWithOwner": "Harzva/botstudio-game-arena",
+    "url": "https://github.com/Harzva/botstudio-game-arena",
+    "description": "Bot Studio AI Game Arena (Ep.01) — Real 10-model Tank Battle Royale bots, 520+ Dou Di Zhu CoT audit logs, Token ledger & interactive GitHub Pages spectator",
+    "isPrivate": false,
+    "isArchived": false,
+    "isFork": false,
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-14T09:10:41Z",
+    "updatedAt": "2026-12-14T09:10:46Z",
+    "createdAt": "2026-12-14T09:10:12Z",
+    "defaultBranchRef": {
+      "name": "main"
+    },
+    "homepageUrl": "https://harzva.github.io/botstudio-game-arena/",
+    "stargazerCount": 0,
+    "forkCount": 0,
+    "repositoryTopics": [],
+    "openGraphImageUrl": "https://opengraph.githubassets.com/metarepo/Harzva/botstudio-game-arena",
+    "pages": {
+      "enabled": true,
+      "url": "https://harzva.github.io/botstudio-game-arena/",
+      "status": "built",
+      "source": {
+        "branch": "main",
+        "path": "/docs"
+      },
+      "httpsEnforced": true
+    },
+    "latestRelease": null
+  },
+  {
     "name": "CampusAgent-QA",
     "nameWithOwner": "Harzva/CampusAgent-QA",
     "url": "https://github.com/Harzva/CampusAgent-QA",
@@ -840,7 +874,7 @@
           "name": "appcast.xml",
           "url": "https://github.com/Harzva/EdgeDeck/releases/download/v0.9.6/appcast.xml",
           "size": 1071,
-          "downloadCount": 6,
+          "downloadCount": 7,
           "contentType": "application/octet-stream"
         },
         {
@@ -1109,7 +1143,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-12T18:18:09Z",
+    "pushedAt": "2026-12-13T17:47:21Z",
     "updatedAt": "2026-11-12T12:15:33Z",
     "createdAt": "2026-05-14T09:29:39Z",
     "defaultBranchRef": {
@@ -1143,7 +1177,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-13T17:39:43Z",
+    "pushedAt": "2026-12-14T19:12:29Z",
     "updatedAt": "2026-11-12T12:07:09Z",
     "createdAt": "2026-05-14T09:27:13Z",
     "defaultBranchRef": {
@@ -1177,7 +1211,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-12T18:26:25Z",
+    "pushedAt": "2026-12-13T17:56:38Z",
     "updatedAt": "2026-11-12T12:26:19Z",
     "createdAt": "2026-05-14T09:29:34Z",
     "defaultBranchRef": {
@@ -1211,7 +1245,7 @@
     "primaryLanguage": {
       "name": "Python"
     },
-    "pushedAt": "2026-12-13T17:41:41Z",
+    "pushedAt": "2026-12-14T19:14:03Z",
     "updatedAt": "2026-11-12T12:09:21Z",
     "createdAt": "2026-05-14T09:29:45Z",
     "defaultBranchRef": {
@@ -1362,7 +1396,7 @@
     "primaryLanguage": {
       "name": "TypeScript"
     },
-    "pushedAt": "2026-12-13T13:41:06Z",
+    "pushedAt": "2026-12-14T14:38:06Z",
     "updatedAt": "2026-12-07T08:10:42Z",
     "createdAt": "2026-04-01T03:55:26Z",
     "defaultBranchRef": {
@@ -1622,28 +1656,28 @@
           "name": "elsevier-skills-v2.7.0.zip",
           "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/elsevier-skills-v2.7.0.zip",
           "size": 53240882,
-          "downloadCount": 16,
+          "downloadCount": 17,
           "contentType": "application/zip"
         },
         {
           "name": "ieee-skills-v2.7.0.zip",
           "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/ieee-skills-v2.7.0.zip",
           "size": 92831483,
-          "downloadCount": 10,
+          "downloadCount": 11,
           "contentType": "application/zip"
         },
         {
           "name": "journal-skill-suites-v2.7.0.zip",
           "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/journal-skill-suites-v2.7.0.zip",
           "size": 148992508,
-          "downloadCount": 8,
+          "downloadCount": 9,
           "contentType": "application/zip"
         },
         {
           "name": "main-figure-site-v2.7.0.zip",
           "url": "https://github.com/Harzva/pami-skill-suites/releases/download/v2.7.0/main-figure-site-v2.7.0.zip",
           "size": 4676658,
-          "downloadCount": 4,
+          "downloadCount": 5,
           "contentType": "application/zip"
         }
       ]
