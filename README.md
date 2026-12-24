@@ -6,7 +6,7 @@ A visual wall for Harzva GitHub Pages sites, demos, docs, and live project surfa
 
 [Open Gallery](https://harzva.github.io/harzva-pages-hub/) | [Project Atlas](https://github.com/Harzva/harzva-project-atlas)
 
-![Pages](https://img.shields.io/badge/pages-43-2D9CDB?style=for-the-badge) ![Auto Update](https://img.shields.io/badge/update-daily-6B8E23?style=for-the-badge)
+![Pages](https://img.shields.io/badge/pages-44-2D9CDB?style=for-the-badge) ![Auto Update](https://img.shields.io/badge/update-daily-6B8E23?style=for-the-badge)
 
 </div>
 
@@ -14,31 +14,33 @@ A visual wall for Harzva GitHub Pages sites, demos, docs, and live project surfa
 
 | Preview | Site | Project | Updated |
 |---|---|---|---:|
-| <img src="https://opengraph.githubassets.com/metarepo/Harzva/harzva-skills-hub" width="260" /> | [harzva-skills-hub](https://harzva.github.io/harzva-skills-hub/) | [Harzva/harzva-skills-hub](https://github.com/Harzva/harzva-skills-hub) | 2026-12-23 |
-| <img src="https://opengraph.githubassets.com/metarepo/Harzva/harzva-project-atlas" width="260" /> | [harzva-project-atlas](https://harzva.github.io/harzva-project-atlas/) | [Harzva/harzva-project-atlas](https://github.com/Harzva/harzva-project-atlas) | 2026-12-23 |
+| <img src="https://opengraph.githubassets.com/metarepo/Harzva/harzva-skills-hub" width="260" /> | [harzva-skills-hub](https://harzva.github.io/harzva-skills-hub/) | [Harzva/harzva-skills-hub](https://github.com/Harzva/harzva-skills-hub) | 2026-12-24 |
+| <img src="https://opengraph.githubassets.com/metarepo/Harzva/harzva-project-atlas" width="260" /> | [harzva-project-atlas](https://harzva.github.io/harzva-project-atlas/) | [Harzva/harzva-project-atlas](https://github.com/Harzva/harzva-project-atlas) | 2026-12-24 |
+| <img src="https://opengraph.githubassets.com/metarepo/Harzva/dot-autoloop" width="260" /> | [dot-autoloop](https://harzva.github.io/dot-autoloop/) | [Harzva/dot-autoloop](https://github.com/Harzva/dot-autoloop) | 2026-12-24 |
+| <img src="https://opengraph.githubassets.com/metarepo/Harzva/learn-likecc" width="260" /> | [learn-likecc](https://harzva.github.io/learn-likecc/) | [Harzva/learn-likecc](https://github.com/Harzva/learn-likecc) | 2026-12-24 |
+| <img src="https://opengraph.githubassets.com/metarepo/Harzva/spidermap" width="260" /> | [spidermap](https://harzva.github.io/spidermap/) | [Harzva/spidermap](https://github.com/Harzva/spidermap) | 2026-12-24 |
+| <img src="https://opengraph.githubassets.com/metarepo/Harzva/superswarm" width="260" /> | [superswarm](https://harzva.github.io/superswarm/) | [Harzva/superswarm](https://github.com/Harzva/superswarm) | 2026-12-24 |
+| <img src="https://opengraph.githubassets.com/metarepo/Harzva/mobilecore" width="260" /> | [mobilecore](https://harzva.github.io/mobilecore/) | [Harzva/mobilecore](https://github.com/Harzva/mobilecore) | 2026-12-24 |
 | <img src="https://opengraph.githubassets.com/metarepo/Harzva/Agent-Job-Interview" width="260" /> | [Agent-Job-Interview](https://harzva.github.io/Agent-Job-Interview/) | [Harzva/Agent-Job-Interview](https://github.com/Harzva/Agent-Job-Interview) | 2026-12-23 |
-| <img src="https://opengraph.githubassets.com/metarepo/Harzva/learn-likecc" width="260" /> | [learn-likecc](https://harzva.github.io/learn-likecc/) | [Harzva/learn-likecc](https://github.com/Harzva/learn-likecc) | 2026-12-23 |
-| <img src="https://opengraph.githubassets.com/metarepo/Harzva/swarm-power" width="260" /> | [swarm-power](https://harzva.github.io/swarm-power/) | [Harzva/swarm-power](https://github.com/Harzva/swarm-power) | 2026-12-23 |
-| <img src="https://opengraph.githubassets.com/metarepo/Harzva/dot-autoloop" width="260" /> | [dot-autoloop](https://harzva.github.io/dot-autoloop/) | [Harzva/dot-autoloop](https://github.com/Harzva/dot-autoloop) | 2026-12-23 |
-| <img src="https://opengraph.githubassets.com/metarepo/Harzva/harzva-release-hub" width="260" /> | [harzva-release-hub](https://harzva.github.io/harzva-release-hub/) | [Harzva/harzva-release-hub](https://github.com/Harzva/harzva-release-hub) | 2026-12-22 |
-| <img src="https://opengraph.githubassets.com/metarepo/Harzva/harzva-pages-hub" width="260" /> | [harzva-pages-hub](https://harzva.github.io/harzva-pages-hub/) | [Harzva/harzva-pages-hub](https://github.com/Harzva/harzva-pages-hub) | 2026-12-22 |
+| <img src="https://opengraph.githubassets.com/metarepo/Harzva/harzva-release-hub" width="260" /> | [harzva-release-hub](https://harzva.github.io/harzva-release-hub/) | [Harzva/harzva-release-hub](https://github.com/Harzva/harzva-release-hub) | 2026-12-23 |
+| <img src="https://opengraph.githubassets.com/metarepo/Harzva/harzva-pages-hub" width="260" /> | [harzva-pages-hub](https://harzva.github.io/harzva-pages-hub/) | [Harzva/harzva-pages-hub](https://github.com/Harzva/harzva-pages-hub) | 2026-12-23 |
 | <img src="https://opengraph.githubassets.com/metarepo/Harzva/game-ddl" width="260" /> | [game-ddl](https://harzva.github.io/game-ddl/) | [Harzva/game-ddl](https://github.com/Harzva/game-ddl) | 2026-12-22 |
 | <img src="https://opengraph.githubassets.com/metarepo/Harzva/context-wrapped" width="260" /> | [context-wrapped](https://harzva.github.io/context-wrapped/) | [Harzva/context-wrapped](https://github.com/Harzva/context-wrapped) | 2026-12-17 |
-| <img src="https://opengraph.githubassets.com/metarepo/Harzva/botstudio-game-arena" width="260" /> | [botstudio-game-arena](https://harzva.github.io/botstudio-game-arena/) | [Harzva/botstudio-game-arena](https://github.com/Harzva/botstudio-game-arena) | 2026-12-14 |
-| <img src="https://opengraph.githubassets.com/metarepo/Harzva/bot-studio" width="260" /> | [bot-studio](https://harzva.github.io/bot-studio/) | [Harzva/bot-studio](https://github.com/Harzva/bot-studio) | 2026-12-13 |
 
 ## All Pages
 
 | Repository | Language | Stars | Forks | Updated | Description |
 |---|---:|---:|---:|---:|---|
-| [harzva-skills-hub](https://github.com/Harzva/harzva-skills-hub) | Python | 0 | 0 | 2026-12-23 | Auto-updating GitHub Pages registry of Harzva Codex skills, workflow skills, and agent recipes. |
-| [harzva-project-atlas](https://github.com/Harzva/harzva-project-atlas) | Python | 0 | 0 | 2026-12-23 | Download-first MetaRepo atlas for Harzva APK, EXE, package, archive, and release asset links. |
+| [harzva-skills-hub](https://github.com/Harzva/harzva-skills-hub) | Python | 0 | 0 | 2026-12-24 | Auto-updating GitHub Pages registry of Harzva Codex skills, workflow skills, and agent recipes. |
+| [harzva-project-atlas](https://github.com/Harzva/harzva-project-atlas) | Python | 0 | 0 | 2026-12-24 | Download-first MetaRepo atlas for Harzva APK, EXE, package, archive, and release asset links. |
+| [dot-autoloop](https://github.com/Harzva/dot-autoloop) | Swift | 0 | 0 | 2026-12-24 | DotCrew（核心引擎 Dot AutoLoop）：围绕 Dot 的本机智能体协作班底——既当总指挥调度 Codex/CodeBuddy/Python，也自带模型执行与复核；含 12 场景、Spider 插件、跨账号交接实录。 |
+| [learn-likecc](https://github.com/Harzva/learn-likecc) | TypeScript | 47 | 8 | 2026-12-24 | Claude Code 源码逆向恢复项目 \| Source Map 逆向 · 架构分析 · 可运行版本 \| 1900+ 文件 · 51万行代码 · 12章节课程 |
+| [spidermap](https://github.com/Harzva/spidermap) | JavaScript | 0 | 0 | 2026-12-24 | SpiderMap（小蜘蛛）：2D/3D 交互式知识图谱 & 9 款免费小机器人游乐场（默认纯娱乐模式，所有扫盘与后台工作功能默认关闭） |
+| [superswarm](https://github.com/Harzva/superswarm) | HTML | 0 | 0 | 2026-12-24 | SuperSwarm — 为你的 Antigravity Swarm 开启 +/++/+++ 狂暴模式 \| 12 native capabilities maxed out, plus/pro/ultra/uncapped tiers, interactive 4-state cockpit & local board replay |
+| [mobilecore](https://github.com/Harzva/mobilecore) | Kotlin | 6 | 2 | 2026-12-24 | Android local LLM runtime with GGUF, llama.cpp, OpenAI-compatible API, benchmarks, and device-aware recommendations. |
 | [Agent-Job-Interview](https://github.com/Harzva/Agent-Job-Interview) | TypeScript | 8 | 0 | 2026-12-23 | Agent job interview roadmap and practice training suite. |
-| [learn-likecc](https://github.com/Harzva/learn-likecc) | TypeScript | 47 | 8 | 2026-12-23 | Claude Code 源码逆向恢复项目 \| Source Map 逆向 · 架构分析 · 可运行版本 \| 1900+ 文件 · 51万行代码 · 12章节课程 |
-| [swarm-power](https://github.com/Harzva/swarm-power) | HTML | 0 | 0 | 2026-12-23 | 为你的 Antigravity Swarm 开启狂暴模式 \| Deep internals teardown, /swarmpro 6-16x high-concurrency skill, roster composer & local board replay studio |
-| [dot-autoloop](https://github.com/Harzva/dot-autoloop) | Python | 0 | 0 | 2026-12-23 | 用 Dot 访问本机项目、持续推进、恢复中断和定时复查。12 个可复用场景、Spider 文件夹地图、离线指令生成器与 6 个真实项目的执行记录。 |
-| [harzva-release-hub](https://github.com/Harzva/harzva-release-hub) | Python | 0 | 0 | 2026-12-22 | Auto-updating release hub for Harzva repositories with direct download assets and GitHub Pages. |
-| [harzva-pages-hub](https://github.com/Harzva/harzva-pages-hub) | Python | 0 | 0 | 2026-12-22 | Visual GitHub Pages hub for Harzva sites, demos, docs, and live project surfaces. |
+| [harzva-release-hub](https://github.com/Harzva/harzva-release-hub) | Python | 0 | 0 | 2026-12-23 | Auto-updating release hub for Harzva repositories with direct download assets and GitHub Pages. |
+| [harzva-pages-hub](https://github.com/Harzva/harzva-pages-hub) | Python | 0 | 0 | 2026-12-23 | Visual GitHub Pages hub for Harzva sites, demos, docs, and live project surfaces. |
 | [game-ddl](https://github.com/Harzva/game-ddl) | JavaScript | 0 | 0 | 2026-12-22 | Game DDL topic family mirror with esports, game versions, and Steam upcoming releases |
 | [context-wrapped](https://github.com/Harzva/context-wrapped) | JavaScript | 0 | 0 | 2026-12-17 | 用自己的智能体在本机做 AI 协作年报与配乐短片。Local HTML, JSON and portrait video export for Codex, Claude Code, Kimi Code and ChatGPT. |
 | [botstudio-game-arena](https://github.com/Harzva/botstudio-game-arena) | JavaScript | 0 | 1 | 2026-12-14 | Bot Studio AI Game Arena (Ep.01) — Real 10-model Tank Battle Royale bots, 520+ Dou Di Zhu CoT audit logs, Token ledger & interactive GitHub Pages spectator |
@@ -54,7 +56,6 @@ A visual wall for Harzva GitHub Pages sites, demos, docs, and live project surfa
 | [awesome-landing-pages](https://github.com/Harzva/awesome-landing-pages) | CSS | 0 | 0 | 2026-10-26 | 漂亮的宣传页：真实截图、设计特点、带源码标记与许可核查。A curated collection of landing pages with source and license notes. |
 | [awesome-bot](https://github.com/Harzva/awesome-bot) | JavaScript | 2 | 0 | 2026-10-26 | A source-backed Bot marketplace: original OpenBot roles, task workflows, searchable discovery and reproducible configuration downloads. |
 | [dsh-superterminal](https://github.com/Harzva/dsh-superterminal) | JavaScript | 0 | 0 | 2026-09-12 | DSH SuperTerminal: native multipane terminals, a local agent library, and DSH-powered command advice. |
-| [mobilecore](https://github.com/Harzva/mobilecore) | Kotlin | 6 | 2 | 2026-09-07 | Android local LLM runtime with GGUF, llama.cpp, OpenAI-compatible API, benchmarks, and device-aware recommendations. |
 | [LDB](https://github.com/Harzva/LDB) | Python | 0 | 0 | 2026-08-31 | Logits DeBiasing for Few-Shot Learning: audited code, protocol, evidence, and project page |
 | [AgentWorkOS](https://github.com/Harzva/AgentWorkOS) | Python | 0 | 0 | 2026-08-31 | Package-managed operating layer for AI agent workspaces: scan, lock, sync, doctor, and install agent context. |
 | [GroupX](https://github.com/Harzva/GroupX) | TypeScript | 0 | 0 | 2026-08-17 | Local group chat broker for Codex, Grok, and Kimi CLIs |
@@ -83,5 +84,5 @@ This MetaRepo refreshes itself with GitHub Actions.
 - Data source: GitHub REST API.
 - Privacy default: public repositories only.
 - Private mode: set `META_INCLUDE_PRIVATE=true` and provide `META_GITHUB_TOKEN` only when the meta repository is private.
-- Generated at: `2026-12-23T10:05:22.694452+00:00`.
+- Generated at: `2026-12-24T10:26:59.421052+00:00`.
 - Private repositories omitted from this public output: `13`.
